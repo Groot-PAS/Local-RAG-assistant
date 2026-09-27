@@ -1,4 +1,4 @@
-# Local Ollama RAG Assistant
+# StealthRAG (Local Ollama RAG Assistant)
 
 A fully local AI chatbot with a web-based interface, powered by **Retrieval-Augmented Generation (RAG)** and **Ollama**. This assistant runs completely offline and can answer your questions based on the documents you upload — including PDFs, Word files, images (OCR), and more.
 
